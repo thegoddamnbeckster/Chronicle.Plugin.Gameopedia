@@ -1,0 +1,10 @@
+﻿{
+  "plugin_id": "chronicle.plugin.gameopedia",
+  "name": "Gameopedia",
+  "version": "1.0.0",
+  "author": "thegoddamnbeckster",
+  "description": "Chronicle metadata plugin for Gameopedia.",
+  "entry_type": "Chronicle.Plugin.Gameopedia.GameopediaPlugin",
+  "min_chronicle_version": "0.6.0",
+  "supported_media_types": ["game"]
+}
